@@ -1,0 +1,18 @@
+Realice un programa que permita conocer la monetización de los videos de YouTube. 
+
+ 
+
+El usuario puede ingresar hasta 20 videos, de los cuales deberá ingresar el nombre del video y la cantidad de reproducciones que el video tiene, además debe ingresar si el video maneja publicidad o no, si el video maneja publicidad, debe pedir el monto de ingresos que ha generado el video, si no tiene publicidad, no debe pedir el último valor. 
+
+ 
+
+Después del ingreso de la información, el programa debe calcular cuál es el promedio de ingresos por vista, sumando el total de vistas que tienen los videos que manejan publicidad y los montos ingresados, calculando la tasa de ingreso por reproducción del video. 
+
+ 
+
+Finalmente, el programa debe pedir cuánto es el monto que se desea ganar y debe devolver cuántas reproducciones de video en YouTube necesita para alcanzar ese monto. 
+
+ 
+
+El programa debe mostrar error cuando se ingresa un valor negativo para los ingresos. 
+
